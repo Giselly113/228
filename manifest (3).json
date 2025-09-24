@@ -1,0 +1,25 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "vyropromo.com",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "vyropromo.com",
+  "start_url": "https://vyropromo.com.br/",
+  "theme_color": "#005bea",
+  "icons": [
+    {
+      "src": "https://vyropromo.com.br/icons/icon-192.png",
+      "type": "image/png",
+      "isSquare": false,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ]
+}
